@@ -17,3 +17,6 @@ Els Chromebooks a  l'institut s'han de connectar a la xarxa gencat_ENS_EDU
 * **Identitat anònima**: 
 
 Guardar activat
+
+Es pot preconfigurar des de la consola Google Admin perquè tots els Chromebooks es connectin automàticament a aquesta xarxa. És cerc que necessiten prèviament estar connectats a internet. Buscar si hi ha alguna opció d'amb un USB fer-ho automàticament.
+Per fer-ho anar a [Devices - Networks](https://admin.google.com/ac/networks/)
